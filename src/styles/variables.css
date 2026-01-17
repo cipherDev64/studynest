@@ -1,0 +1,66 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  /* Default Theme: Rainy Night */
+  --font-main: 'Manrope', sans-serif;
+  --font-accent: 'Cormorant', serif;
+
+  --transition-speed: 0.5s;
+  --transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Theme 1: Rainy Night */
+[data-theme="rainy"] {
+  --bg-gradient: linear-gradient(to bottom, #0f172a, #1e293b); /* Deep Blue/Charcoal */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent-color: #7dd3fc;
+  --glass-bg: rgba(30, 41, 59, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --timer-color: rgba(125, 211, 252, 0.8);
+  --btn-hover: rgba(255, 255, 255, 0.1);
+}
+
+/* Theme 2: Warm Sunset */
+[data-theme="sunset"] {
+  --bg-gradient: linear-gradient(to bottom, #ffa07a, #e9967a); /* Light Salmon/Dark Salmon - Soft Sunset */
+  /* Let's refine for "calm sky gradient" */
+  --bg-gradient: linear-gradient(180deg, #FF9A9E 0%, #FECFEF 99%, #FECFEF 100%); /* Placeholder soft sunset */
+  --bg-gradient: linear-gradient(to bottom, #d6ae7b, #eacda3); /* Golden hour attempt */
+  /* Redoing carefully based on "Warm Sunset" description */
+  --bg-gradient: linear-gradient(to bottom right, #f6d365 0%, #fda085 100%);
+  
+  --text-primary: #4a3b32;
+  --text-secondary: #7c6a5a;
+  --accent-color: #e67e22; /* Warm orange */
+  --glass-bg: rgba(255, 255, 255, 0.2);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --timer-color: rgba(230, 126, 34, 0.8);
+  --btn-hover: rgba(255, 255, 255, 0.3);
+}
+
+/* Theme 3: Cozy Cafe */
+[data-theme="cafe"] {
+  --bg-gradient: linear-gradient(to bottom, #3e2723, #5d4037); /* Warm Browns */
+  --text-primary: #efebe9;
+  --text-secondary: #bcaaa4;
+  --accent-color: #d7ccc8;
+  --glass-bg: rgba(62, 39, 35, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --timer-color: rgba(215, 204, 200, 0.8);
+  --btn-hover: rgba(255, 255, 255, 0.1);
+}
+
+/* Theme 4: Minimal Snowy */
+[data-theme="snow"] {
+  --bg-gradient: linear-gradient(to bottom, #e2e8f0, #f8fafc); /* Cool Grays/White */
+  --text-primary: #334155;
+  --text-secondary: #64748b;
+  --accent-color: #94a3b8;
+  --glass-bg: rgba(255, 255, 255, 0.5);
+  --glass-border: rgba(203, 213, 225, 0.5);
+  --timer-color: rgba(71, 85, 105, 0.8);
+  --btn-hover: rgba(0, 0, 0, 0.05);
+}
